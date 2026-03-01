@@ -121,26 +121,32 @@ class DownloadsActivity : AppCompatActivity() {
                         }
                         
                         // Update database
-                        val updated = downloadItem.copy(
-                            id = id,
-                            status = DownloadStatus.COMPLETED,
-                            localPath = file.absolutePath,
-                            completedAt = System.currentTimeMillis()
-                        )
-                        downloadDao.updateDownload(updated)
+                        lifecycleScope.launch {
+                            val updated = downloadItem.copy(
+                                id = id,
+                                status = DownloadStatus.COMPLETED,
+                                localPath = file.absolutePath,
+                                completedAt = System.currentTimeMillis()
+                            )
+                            downloadDao.updateDownload(updated)
+                        }
                         
                         runOnUiThread {
                             Toast.makeText(this@DownloadsActivity, R.string.download_complete, Toast.LENGTH_SHORT).show()
                         }
                     } else {
-                        downloadDao.deleteDownloadById(id)
+                        lifecycleScope.launch {
+                            downloadDao.deleteDownloadById(id)
+                        }
                         runOnUiThread {
                             Toast.makeText(this@DownloadsActivity, R.string.download_failed, Toast.LENGTH_SHORT).show()
                         }
                     }
                 } catch (e: Exception) {
                     e.printStackTrace()
-                    downloadDao.deleteDownloadById(id)
+                    lifecycleScope.launch {
+                        downloadDao.deleteDownloadById(id)
+                    }
                     runOnUiThread {
                         Toast.makeText(this@DownloadsActivity, R.string.download_failed, Toast.LENGTH_SHORT).show()
                     }

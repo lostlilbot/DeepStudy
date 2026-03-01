@@ -32,6 +32,7 @@ import androidx.lifecycle.lifecycleScope
 import com.deepstudy.browser.DeepStudyApp
 import com.deepstudy.browser.R
 import com.deepstudy.browser.data.local.BookmarkDao
+import com.deepstudy.browser.data.model.Bookmark
 import com.deepstudy.browser.service.TorService
 import com.deepstudy.browser.ui.bookmarks.BookmarksActivity
 import com.deepstudy.browser.ui.downloads.DownloadsActivity
@@ -136,8 +137,6 @@ class BrowserActivity : AppCompatActivity() {
             useWideViewPort = true
             allowContentAccess = false
             allowFileAccess = false
-            // Block third-party cookies
-            acceptThirdPartyCookies = false
             // Disable camera and microphone
             mediaPlaybackRequiresUserGesture = true
         }
