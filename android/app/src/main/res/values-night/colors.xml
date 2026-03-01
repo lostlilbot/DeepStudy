@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors (dark mode) -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#42A5F5</color>
+    
+    <!-- Accent -->
+    <color name="accent">#FF7043</color>
+    <color name="accent_dark">#E64A19</color>
+    
+    <!-- Background -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2D2D2D</color>
+    
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Status colors -->
+    <color name="success">#81C784</color>
+    <color name="warning">#FFD54F</color>
+    <color name="error">#EF5350</color>
+    
+    <!-- Tor indicator -->
+    <color name="tor_connected">#81C784</color>
+    <color name="tor_connecting">#FFD54F</color>
+    <color name="tor_disconnected">#EF5350</color>
+    
+    <!-- Security levels -->
+    <color name="security_standard">#81C784</color>
+    <color name="security_safer">#FFD54F</color>
+    <color name="security_safest">#EF5350</color>
+    
+    <!-- Divider -->
+    <color name="divider">#3D3D3D</color>
+    
+    <!-- WebView -->
+    <color name="webview_bg">#1E1E1E</color>
+    <color name="address_bar_bg">#2D2D2D</color>
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepStudy Browser</string>
+    
+    <!-- Browser -->
+    <string name="address_hint">Enter URL or search .onion sites</string>
+    <string name="btn_go">Go</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_forward">Forward</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_bookmarks">Bookmarks</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_downloads">Downloads</string>
+    <string name="btn_settings">Settings</string>
+    
+    <!-- Search -->
+    <string name="search_title">Deep Web Search</string>
+    <string name="search_hint">Search the deep web...</string>
+    <string name="search_engine_ahmia">Ahmia</string>
+    <string name="search_engine_duckduckgo">DuckDuckGo</string>
+    <string name="no_results">No results found</string>
+    
+    <!-- Bookmarks -->
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmark_added">Bookmark added</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="add_bookmark">Add Bookmark</string>
+    <string name="bookmark_name">Name</string>
+    <string name="bookmark_url">URL</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    
+    <!-- Downloads -->
+    <string name="downloads_title">Downloads</string>
+    <string name="no_downloads">No downloads yet</string>
+    <string name="download_started">Download started</string>
+    <string name="download_complete">Download complete</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_warning">Warning: Files from the dark web may contain malware. Proceed with caution.</string>
+    <string name="open_file">Open File</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="security_level">Security Level</string>
+    <string name="security_standard">Standard</string>
+    <string name="security_safer">Safer</string>
+    <string name="security_safest">Safest</string>
+    <string name="security_standard_desc">All features enabled</string>
+    <string name="security_safer_desc">Disable JavaScript on .onion sites</string>
+    <string name="security_safest_desc">Disable JavaScript everywhere, no media autoplay</string>
+    <string name="tor_bridges">Tor Bridges</string>
+    <string name="tor_bridges_desc">Configure bridges for censored networks</string>
+    <string name="bridge_config">Bridge Configuration</string>
+    <string name="use_bridges">Use Bridges</string>
+    <string name="custom_bridges">Custom Bridges</string>
+    <string name="javascript">JavaScript</string>
+    <string name="javascript_enabled">Enable JavaScript</string>
+    <string name="javascript_desc">Enable JavaScript (reduces security)</string>
+    <string name="about">About</string>
+    <string name="version">Version %s</string>
+    
+    <!-- Tor -->
+    <string name="tor_starting">Starting Tor...</string>
+    <string name="tor_connecting">Connecting to Tor network...</string>
+    <string name="tor_connected">Tor connected</string>
+    <string name="tor_failed">Tor connection failed</string>
+    <string name="tor_bootstrap_progress">Tor bootstrap: %d%%</string>
+    <string name="tor_notification_title">DeepStudy Browser</string>
+    <string name="tor_notification_text">Tor is running - Your connection is anonymous</string>
+    <string name="tor_notification_channel">Tor Service</string>
+    
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">Important Disclaimer</string>
+    <string name="disclaimer_message">DeepStudy Browser is designed for legal, educational research purposes only.\n\nWARNING: The dark web may contain harmful content, malware, and illegal materials. Use this application responsibly and at your own risk.\n\nBy using this app, you agree to:\n- Use it only for legal purposes\n- Not access illegal content\n- Take responsibility for your actions</string>
+    <string name="disclaimer_accept">I Accept</string>
+    <string name="disclaimer_decline">Decline</string>
+    
+    <!-- Errors -->
+    <string name="error_load_page">Failed to load page</string>
+    <string name="error_invalid_url">Invalid URL</string>
+    <string name="error_tor_not_connected">Please wait for Tor to connect</string>
+    <string name="error_connection">Connection error</string>
+</resources>
