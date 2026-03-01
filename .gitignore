@@ -46,5 +46,6 @@ android/app/build
 android/build
 android/local.properties
 
-# releases - keep APK files
-# releases/
+# releases
+# releases/ - keep APK files in releases folder
+!releases/
