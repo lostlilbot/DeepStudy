@@ -70,13 +70,13 @@ export default function Home() {
           <h2 className="text-2xl font-semibold mb-6">Get Started</h2>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="#"
+              href="https://github.com/deepstudy/browser/releases/latest/download/app-debug.apk"
               className="px-8 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg font-semibold transition-colors"
             >
               Download Android App
             </a>
             <a
-              href="#"
+              href="https://github.com/deepstudy/browser"
               className="px-8 py-3 bg-neutral-700 hover:bg-neutral-600 rounded-lg font-semibold transition-colors"
             >
               View on GitHub
