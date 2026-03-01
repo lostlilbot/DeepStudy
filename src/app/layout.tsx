@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "DeepStudy Browser - Privacy-Focused Web Browser",
+  description: "A privacy-focused Android web browser with Tor integration. Browse anonymously with our modern web and mobile application.",
 };
 
 export default function RootLayout({
